@@ -1,0 +1,76 @@
+/* ===== BACKGROUND UTAMA ===== */
+body {
+    background: linear-gradient(135deg, #1e90ff, #00bfff);
+    min-height: 100vh;
+}
+
+/* Container konten */
+.pc-container {
+    background: transparent;
+}
+
+/* ===== CARD TETAP PUTIH ===== */
+.card,
+.pc-card {
+    background-color: #ffffff !important;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    border: none;
+}
+
+/* Judul card */
+.card-title {
+    font-weight: 600;
+    color: #333;
+}
+
+/* ===== TABEL ===== */
+.table {
+    background-color: #ffffff;
+}
+
+/* ===== SIDEBAR TETAP AMAN ===== */
+.pc-sidebar {
+    background: #0d6efd;
+}
+
+/* ===== HEADER ===== */
+.pc-header {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(6px);
+}
+
+/* ===== FOOTER ===== */
+.pc-footer {
+    background: transparent;
+}
+
+/* Warna teks menu sidebar */
+.pc-sidebar .pc-link,
+.pc-sidebar .pc-mtext,
+.pc-sidebar .pc-caption label {
+    color: #ffffff !important;
+    opacity: 0.95;
+}
+
+/* Icon sidebar */
+.pc-sidebar .pc-micon i {
+    color: #ffffff !important;
+}
+
+/* Hover menu */
+.pc-sidebar .pc-item:hover > .pc-link {
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff !important;
+}
+
+/* Menu aktif */
+.pc-sidebar .pc-item.active > .pc-link {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff !important;
+}
+
+/* Judul section (Pages) */
+.pc-sidebar .pc-caption {
+    color: #e0e0e0;
+}

@@ -1,0 +1,44 @@
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0d6efd, #0a58ca);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .login-card {
+            border-radius: 18px;
+            overflow: hidden;
+            max-width: 900px;
+            width: 100%;
+        }
+
+        .login-left {
+            background: linear-gradient(180deg, #0d6efd, #084298);
+            color: white;
+        }
+
+        .login-left i {
+            font-size: 4rem;
+        }
+
+        .login-right {
+            padding: 3rem;
+        }
+
+        .btn-login-option {
+            font-weight: 600;
+            font-size: 1rem;
+            padding: 0.9rem;
+            border-radius: 12px;
+        }
+
+        .btn-login-option i {
+            font-size: 1.1rem;
+        }
+
+        @media (max-width: 768px) {
+            .login-right {
+                padding: 2rem;
+            }
+        }

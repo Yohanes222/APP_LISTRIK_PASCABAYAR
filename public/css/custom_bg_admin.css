@@ -1,0 +1,116 @@
+/* =====================
+   GLOBAL BACKGROUND
+===================== */
+body {
+    background: linear-gradient(135deg, #1e90ff, #0d6efd) !important;
+    min-height: 100vh;
+}
+
+/* Area konten utama */
+.pc-container,
+.pc-content {
+    background: transparent !important;
+}
+
+/* =====================
+   CARD STYLE
+===================== */
+.card {
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* =====================
+   HEADER
+===================== */
+.pc-header {
+    background: linear-gradient(135deg, #1e90ff, #0d6efd) !important;
+    color: #fff;
+}
+
+.pc-header .pc-head-link,
+.pc-header span {
+    color: #fff !important;
+}
+
+/* =====================
+   SIDEBAR
+===================== */
+.pc-sidebar {
+    background: linear-gradient(180deg, #0d6efd, #084298) !important;
+}
+
+.pc-sidebar .pc-link {
+    color: #e0e7ff !important;
+}
+
+.pc-sidebar .pc-link:hover,
+.pc-sidebar .pc-item.active > .pc-link {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff !important;
+    border-radius: 10px;
+}
+
+/* =====================
+   FOOTER
+===================== */
+.pc-footer {
+    background: linear-gradient(135deg, #0d6efd, #1e90ff) !important;
+    color: #fff;
+}
+
+/* =====================
+   TABLE
+===================== */
+.table thead {
+    background-color: #e7f1ff;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f7ff;
+}
+
+/* =====================
+   BUTTON
+===================== */
+.btn-primary {
+    background: linear-gradient(135deg, #1e90ff, #0d6efd);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #0d6efd, #084298);
+}
+
+/* ====== DARK MODE CARD TEXT ====== */
+body.dark-mode .card,
+body.dark-mode .card * {
+    color: #f8fafc !important; /* putih terang */
+}
+
+/* Header card lebih tegas */
+body.dark-mode .card-header {
+    color: #ffffff !important;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Small text biar tetap kebaca */
+body.dark-mode .card small,
+body.dark-mode .card .opacity-75 {
+    color: #cbd5f5 !important;
+}
+
+/* Table */
+body.dark-mode table {
+    color: #f8fafc;
+}
+
+body.dark-mode .table-light {
+    background: #334155 !important;
+}
+
+/* Badge tetap kontras */
+body.dark-mode .badge {
+    color: #ffffff !important;
+}
+
